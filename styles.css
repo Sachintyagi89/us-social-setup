@@ -460,8 +460,14 @@ main { display: block; outline: none; }
 
 /* Ordered instructions */
 .do { list-style: none; padding: 0; margin: 0; counter-reset: d; display: grid; gap: 14px; }
+.do[start="2"] { counter-reset: d 1; }
+.do[start="3"] { counter-reset: d 2; }
 .do[start="4"] { counter-reset: d 3; }
+.do[start="5"] { counter-reset: d 4; }
 .do[start="6"] { counter-reset: d 5; }
+.do[start="7"] { counter-reset: d 6; }
+.do[start="8"] { counter-reset: d 7; }
+.do[start="9"] { counter-reset: d 8; }
 .do > li { counter-increment: d; position: relative; padding-left: 46px; min-height: 32px; }
 .do > li::before {
   content: counter(d); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%;

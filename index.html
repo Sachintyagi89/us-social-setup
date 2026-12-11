@@ -893,13 +893,17 @@
 <section class="step" id="step-stay-on" data-phase="2" aria-labelledby="h-stay-on">
   <header class="step__head">
     <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
-    <h2 id="h-stay-on" tabindex="-1">Turn off Background App Refresh and test Happ</h2>
-    <p class="lede">The connection must hold while the phone sleeps.</p>
+    <h2 id="h-stay-on" tabindex="-1">Turn off Background App Refresh for all apps</h2>
+    <p class="lede">This stops TikTok and Instagram from going online in the background, for example when Happ is off.</p>
   </header>
   <div class="step__body">
     <div class="step__main">
       <ol class="do">
-        <li>Go to <span class="val val--path"><code>Settings → General → Background App Refresh</code></span> Set it to <strong>Off</strong>.</li>
+        <li>Go to <span class="val val--path"><code>Settings → General → Background App Refresh</code></span></li>
+        <li>Tap <strong>Background App Refresh</strong> at the top. Choose <strong>Off</strong>. This turns it off for all apps.</li>
+      </ol>
+      <h3>Then test that Happ stays on</h3>
+      <ol class="do" start="3">
         <li>Turn Happ on.</li>
         <li>Lock the phone for 10 minutes.</li>
         <li>Unlock it. Check that the VPN is still on.</li>
