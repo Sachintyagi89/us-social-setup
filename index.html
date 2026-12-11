@@ -158,7 +158,7 @@
           <circle cx="522" cy="352" r="16" fill="#FF8F57" opacity=".22"/>
           <circle cx="522" cy="352" r="7.5" fill="#FF8F57"/>
         </g>
-        <!-- a clock that shows the time in Los Angeles -->
+        <!-- a clock that shows US (Pacific) time -->
         <g class="glyph" transform="translate(562 322)">
           <circle cx="0" cy="0" r="13" fill="#0B1430" stroke="#FFB866" stroke-width="1.8"/>
           <line id="la-hour" x1="0" y1="0" x2="0" y2="-6.5" stroke="#FFD08A" stroke-width="2" stroke-linecap="round" transform="rotate(300)"/>
@@ -168,7 +168,7 @@
       </svg>
       <span class="sky__label sky__label--in"><b>India</b><span>Your iPhone</span></span>
       <span class="sky__label sky__label--px"><b>Proxy</b><span>Your own Decodo IP</span></span>
-      <span class="sky__label sky__label--la"><b>Los Angeles</b><span>What TikTok sees</span></span>
+      <span class="sky__label sky__label--la"><b>US city</b><span>What TikTok sees</span></span>
     </div>
   </div>
 
@@ -187,8 +187,8 @@
       </li>
       <li class="route-card">
         <span class="route-card__pin route-card__pin--la" aria-hidden="true"></span>
-        <h4>Los Angeles</h4>
-        <p>TikTok, Instagram and YouTube see a US address and a US time zone.</p>
+        <h4>Your US city</h4>
+        <p>TikTok, Instagram and YouTube see a US address and a US time zone. For example, Los Angeles.</p>
       </li>
     </ol>
 
@@ -230,7 +230,7 @@
         <span class="rb-dot" id="rb-dot" style="left:2.4%;top:83.33%"></span>
       </div>
       <div class="routebar__labels" aria-hidden="true">
-        <span>India</span><span>Proxy</span><span>Los Angeles</span>
+        <span>India</span><span>Proxy</span><span>US city</span>
       </div>
     </div>
 
@@ -389,10 +389,10 @@
   </header>
   <div class="step__body">
     <div class="step__main">
-      <div class="pairs" role="img" aria-label="Phone 1 uses port 10001. Phone 2 uses port 10002. Phone 3 uses port 10003. Each port is one fixed IP in Los Angeles.">
-        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 1</span><span class="pair__line"></span><span class="pair__port">10001</span><span class="pair__line"></span><span class="pair__ip">LA IP 1</span></div>
-        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 2</span><span class="pair__line"></span><span class="pair__port">10002</span><span class="pair__line"></span><span class="pair__ip">LA IP 2</span></div>
-        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 3</span><span class="pair__line"></span><span class="pair__port">10003</span><span class="pair__line"></span><span class="pair__ip">LA IP 3</span></div>
+      <div class="pairs" role="img" aria-label="Phone 1 uses port 10001. Phone 2 uses port 10002. Phone 3 uses port 10003. Each port is one fixed IP in your US city.">
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 1</span><span class="pair__line"></span><span class="pair__port">10001</span><span class="pair__line"></span><span class="pair__ip">US IP 1</span></div>
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 2</span><span class="pair__line"></span><span class="pair__port">10002</span><span class="pair__line"></span><span class="pair__ip">US IP 2</span></div>
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 3</span><span class="pair__line"></span><span class="pair__port">10003</span><span class="pair__line"></span><span class="pair__ip">US IP 3</span></div>
       </div>
       <ul class="checks">
         <li>With 3 IPs, you can run 3 phones.</li>
@@ -430,7 +430,7 @@
 
       <h3>Work Gmail on this phone: don't</h3>
       <ul class="crosses">
-        <li>Google may flag sign-ins from India and Los Angeles.</li>
+        <li>Google may flag sign-ins from India and the US.</li>
         <li>Google Workspace admins can see US sign-ins. Some require a device-management profile. That profile lets IT see or wipe the phone.</li>
         <li>Contact sync plus TikTok access to contacts can suggest the account to your real contacts.</li>
         <li>Each time the proxy drops, the phone syncs from an Indian IP.</li>
@@ -613,7 +613,7 @@
         <li>Make a Decodo account. You can buy on a laptop. You do not need the iPhone for this step.</li>
         <li>Choose the <strong>Dedicated ISP</strong> plan. On the product list, it shows as “Dedicated static residential (ISP) proxies”, under “Pay per dedicated IP”.</li>
         <li>Plan: <strong>3 IPs</strong>.</li>
-        <li>Location: <strong>United States</strong>, then pick a city. We used <strong>Los Angeles (California)</strong> for all 3.</li>
+        <li>Location: <strong>United States</strong>, then pick a city, for example <strong>Los Angeles (California)</strong>. You can use one city for all 3 IPs.</li>
       </ol>
       <div class="callout callout--warn">
         <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
@@ -888,8 +888,8 @@
         <li>Look for these values:
           <ul class="expect">
             <li><code>"country":"US"</code></li>
-            <li><code>"city":"Los Angeles"</code></li>
-            <li><code>"tz":<wbr>"America/<wbr>Los_Angeles"</code></li>
+            <li><code>"city"</code><span>your proxy city, for example <b>Los Angeles</b></span></li>
+            <li><code>"tz"</code><span>that city's time zone, for example <b>America/<wbr>Los_Angeles</b></span></li>
           </ul>
         </li>
         <li>Check <code>asn</code> and <code>org_name</code>. They must belong to an internet or telecom provider, not a hosting company. Names with words like Hosting, Cloud, Server or Data Center are hosting companies.</li>
@@ -963,9 +963,7 @@
       <ol class="do">
         <li>Go to <span class="val val--path"><code>Settings → General → Date &amp; Time</code></span></li>
         <li>Turn off <strong>Set Automatically</strong>.</li>
-        <li>Tap <strong>Time Zone</strong>. Type this city:
-          <span class="val val--block"><code>Los Angeles</code></span>
-        </li>
+        <li>Tap <strong>Time Zone</strong>. Type the time zone city from the table below. For example, a Los Angeles IP uses <strong>Los Angeles</strong>.</li>
       </ol>
       <div class="table-wrap">
         <table class="tbl tbl--2">
@@ -975,6 +973,7 @@
             <tr><th scope="row" data-label="Proxy city">Los Angeles (California)</th><td data-label="Time zone to pick">Los Angeles</td></tr>
             <tr><th scope="row" data-label="Proxy city">Oregon</th><td data-label="Time zone to pick">Los Angeles</td></tr>
             <tr><th scope="row" data-label="Proxy city">Chicago</th><td data-label="Time zone to pick">Chicago</td></tr>
+            <tr><th scope="row" data-label="Proxy city">New York City or Boston</th><td data-label="Time zone to pick">New York</td></tr>
           </tbody>
         </table>
       </div>
@@ -991,7 +990,7 @@
           </ul>
         </div>
       </div>
-      <figcaption>Set Automatically off. Time Zone: Los Angeles. Simplified drawing.</figcaption>
+      <figcaption>Set Automatically off. Time Zone set to the proxy city, here Los Angeles. Simplified drawing.</figcaption>
     </figure>
   </div>
 </section>
@@ -1236,7 +1235,7 @@
           <li>Upload the files to a folder in <strong>your own</strong> Google Drive. Set the folder to “Anyone with the link can view”. Open the link in Safari on the iPhone and download. No login needed.</li>
           <li>Or share the folder with the phone's new Gmail. Then in the Drive app: <span class="crumb">Shared with me → ⋯ → Send a copy → Save video</span></li>
         </ul>
-        <p class="note">Don't log in to the phone's new Gmail from other devices. Google sees India and Los Angeles at the same time and may lock it.</p>
+        <p class="note">Don't log in to the phone's new Gmail from other devices. Google sees India and the US at the same time and may lock it.</p>
       </details>
 
       <h3>Avoid on this phone</h3>
@@ -1259,7 +1258,7 @@
       <ul class="checks">
         <li>Start with one post a day on each platform. Build up slowly.</li>
         <li>Don't upload dozens of videos in week one.</li>
-        <li>Post when the US is awake. Evening in Los Angeles is about <strong>8–11 AM in India</strong>.</li>
+        <li>Post when the US is awake. US evening is morning in India. For example, evening in Los Angeles is about <strong>8–11 AM in India</strong>. Evening in New York is about <strong>5:30–8:30 AM</strong>.</li>
         <li>Track the views for the first two weeks.</li>
       </ul>
 
@@ -1332,7 +1331,7 @@
           <ul>
             <li>Keep Happ on the whole time any social app is open.</li>
             <li>Use only this phone for these accounts.</li>
-            <li>Keep the phone in English, US region, Los Angeles time zone.</li>
+            <li>Keep the phone in English, US region and your proxy city's time zone.</li>
             <li>Watch and engage in your niche before you post.</li>
             <li>Start with a few posts, then slowly post more.</li>
             <li>Check the views on new videos.</li>
@@ -1389,7 +1388,7 @@
     <ul class="fixes">
       <li class="fix" id="fix-slow">
         <h3 tabindex="-1">The internet is very slow</h3>
-        <p>Some slowness is normal. Traffic goes from India to Los Angeles and back.</p>
+        <p>Some slowness is normal. Traffic goes from India to the US and back.</p>
         <ol class="do">
           <li>Run a speed test with Happ off, then with Happ on.</li>
           <li>Test on another network too, for example a phone hotspot. This shows if the office Wi-Fi is the cause.</li>

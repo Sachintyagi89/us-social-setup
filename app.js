@@ -215,7 +215,7 @@
   const WINS = [
     'Before you start: done. Next, set up the iPhone.',
     'Phase 1 done: the iPhone is reset and has its own US Apple Account.',
-    'Phase 2 done: your phone now looks like it is in Los Angeles.',
+    'Phase 2 done: your phone now looks like it is in the US.',
     'Phase 3 done: your new US accounts are ready to warm up.',
   ];
   const desktop = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : { matches: false };
