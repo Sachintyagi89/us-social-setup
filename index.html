@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>US Social Setup: a step-by-step iPhone guide</title>
+  <meta name="description" content="A calm, step-by-step guide to set up one iPhone in India for US TikTok, Instagram and YouTube accounts, with a dedicated US proxy.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F3F5FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0A1124" media="(prefers-color-scheme: dark)">
+  <meta name="referrer" content="no-referrer">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v6c0 4.5-3.2 7.8-7.5 9-4.3-1.2-7.5-4.5-7.5-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="7" y="14" width="10" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="4.5" cy="6" r="1.4" fill="currentColor"/><circle cx="4.5" cy="12" r="1.4" fill="currentColor"/><circle cx="4.5" cy="18" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 4.5a5 5 0 0 0-6.2 6.2L3.5 15.5a2.1 2.1 0 0 0 3 3l4.8-4.8a5 5 0 0 0 6.2-6.2l-3 3-2.6-.4-.4-2.6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 5.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <h1 class="brand">
+      <a href="#" class="brand__link">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FA3FF"/><stop offset="1" stop-color="#FF8F57"/></linearGradient></defs>
+          <rect width="64" height="64" rx="16" fill="#0B1430"/>
+          <path d="M12 44 C 22 18, 42 18, 52 44" fill="none" stroke="url(#bm)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 7"/>
+          <circle cx="12" cy="44" r="5" fill="#7FA3FF"/><circle cx="32" cy="24.5" r="4" fill="#EDF1FB"/><circle cx="52" cy="44" r="6" fill="#FF8F57"/>
+        </svg>
+        <span class="brand__name">US Social Setup</span>
+      </a>
+    </h1>
+    <nav class="topnav" aria-label="Main">
+      <a class="topnav__link" href="#step-need" data-nav="guide"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg><span>Guide</span></a>
+      <a class="topnav__link" href="#rules" data-nav="rules"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><span>Daily rules</span></a>
+      <a class="topnav__link" href="#fix" data-nav="fix"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg><span>Fix a problem</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================== START ============================== -->
+<section id="view-start" class="view view--start" aria-labelledby="start-title">
+  <div class="wrap hero">
+    <div class="hero__text">
+      <p class="hero__pre"><span class="dot dot--sun" aria-hidden="true"></span>A guided setup for one iPhone</p>
+      <h2 id="start-title" class="hero__title" tabindex="-1">Set up a US phone for TikTok, Instagram and YouTube.</h2>
+      <p class="hero__sub">This guide takes you from a reset iPhone in India to new US accounts that are ready to post. You do one step at a time. <span class="save-note">Your progress saves in this browser.</span></p>
+
+      <div class="resume" id="resume" hidden>
+        <p class="resume__label">Continue where you left off</p>
+        <a class="btn btn--primary btn--lg" id="resume-link" href="#step-need"><span id="resume-text">Continue</span><svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <p class="resume__meta" id="resume-meta"></p>
+        <div class="resume__more">
+          <a class="btn btn--quiet" href="#step-need">Go to step 1</a>
+          <button class="btn btn--quiet" type="button" id="restart-open" aria-controls="restart-confirm" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-reset"/></svg>Start over</button>
+        </div>
+        <div class="reset__confirm" id="restart-confirm" hidden>
+          <p id="restart-q" tabindex="-1">Clear all ticks and start again? This only affects this browser.</p>
+          <div class="reset__actions">
+            <button class="btn btn--danger btn--sm" type="button" id="restart-yes">Yes, start over</button>
+            <button class="btn btn--ghost btn--sm" type="button" id="restart-no">Cancel</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__cta" id="start-cta">
+        <a class="btn btn--primary btn--lg" href="#step-need">Start the setup<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a>
+        <a class="textlink" href="#rules"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>See the daily rules</a>
+      </div>
+
+      <ul class="facts" aria-label="At a glance">
+        <li><strong>24 steps</strong><span>one at a time</span></li>
+        <li><strong>1–2 hours</strong><span>to set up</span></li>
+        <li><strong>3–5 days</strong><span>of warm-up</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__art sky" aria-hidden="true">
+      <svg class="sky__svg" viewBox="0 0 640 440" preserveAspectRatio="xMidYMax slice" focusable="false">
+        <defs>
+          <linearGradient id="hz-line" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#7FA3FF" stop-opacity=".2"/>
+            <stop offset=".6" stop-color="#FFB866" stop-opacity=".7"/>
+            <stop offset="1" stop-color="#FF8F57"/>
+          </linearGradient>
+          <linearGradient id="route-g" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#8FB0FF"/>
+            <stop offset=".5" stop-color="#EDF1FB"/>
+            <stop offset="1" stop-color="#FF9A5E"/>
+          </linearGradient>
+          <radialGradient id="sun-g" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#FFD08A"/>
+            <stop offset=".55" stop-color="#FF9A5E"/>
+            <stop offset="1" stop-color="#FF7A4A" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="glow-g" cx=".85" cy="1" r=".75">
+            <stop offset="0" stop-color="#FF8F57" stop-opacity=".55"/>
+            <stop offset=".45" stop-color="#FF8F57" stop-opacity=".12"/>
+            <stop offset="1" stop-color="#FF8F57" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="640" height="440" fill="url(#glow-g)"/>
+        <g class="stars" fill="#DDE6FF">
+          <circle cx="40" cy="40" r="1.2"/><circle cx="96" cy="88" r=".9"/><circle cx="150" cy="30" r="1.4"/><circle cx="210" cy="72" r=".8"/>
+          <circle cx="262" cy="22" r="1.1"/><circle cx="300" cy="96" r=".9"/><circle cx="352" cy="44" r="1.3"/><circle cx="408" cy="20" r=".8"/>
+          <circle cx="446" cy="80" r="1.1"/><circle cx="500" cy="36" r=".9"/><circle cx="560" cy="64" r="1.2"/><circle cx="604" cy="24" r=".8"/>
+          <circle cx="70" cy="150" r=".8"/><circle cx="128" cy="196" r="1.1"/><circle cx="34" cy="238" r=".9"/><circle cx="190" cy="132" r=".8"/>
+          <circle cx="586" cy="140" r=".9"/><circle cx="612" cy="196" r="1.1"/><circle cx="470" cy="150" r=".8"/><circle cx="240" cy="180" r=".7"/>
+          <circle class="tw tw1" cx="120" cy="56" r="1.8"/><circle class="tw tw2" cx="388" cy="110" r="1.6"/><circle class="tw tw3" cx="540" cy="104" r="1.7"/>
+        </g>
+        <circle cx="566" cy="372" r="74" fill="url(#sun-g)"/>
+        <path d="M-20 372 Q 320 300 660 372 L 660 460 L -20 460 Z" fill="#071022"/>
+        <path d="M-20 372 Q 320 300 660 372" fill="none" stroke="url(#hz-line)" stroke-width="1.6"/>
+        <path id="hero-route" d="M118 352 Q 320 40 522 352" fill="none" stroke="url(#route-g)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 9" class="hero-route"/>
+        <circle class="packet" r="4.5" fill="#FFD08A">
+          <animateMotion dur="5.5s" repeatCount="indefinite" path="M118 352 Q 320 40 522 352" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+        </circle>
+        <g class="node">
+          <circle cx="118" cy="352" r="14" fill="#8FB0FF" opacity=".18"/>
+          <circle cx="118" cy="352" r="6.5" fill="#8FB0FF"/>
+        </g>
+        <!-- one iPhone, in India -->
+        <g class="glyph" transform="translate(76 318)">
+          <rect x="0" y="0" width="17" height="30" rx="4.5" fill="#0B1430" stroke="#8FB0FF" stroke-width="1.8"/>
+          <rect x="6" y="3" width="5" height="1.8" rx=".9" fill="#8FB0FF"/>
+        </g>
+        <g class="node">
+          <circle cx="320" cy="196" r="16" fill="#EDF1FB" opacity=".12"/>
+          <rect x="311" y="187" width="18" height="18" rx="5" fill="#0B1430" stroke="#EDF1FB" stroke-width="2"/>
+          <circle cx="320" cy="196" r="3" fill="#EDF1FB"/>
+        </g>
+        <g class="node">
+          <circle cx="522" cy="352" r="16" fill="#FF8F57" opacity=".22"/>
+          <circle cx="522" cy="352" r="7.5" fill="#FF8F57"/>
+        </g>
+        <!-- a clock that shows the time in Los Angeles -->
+        <g class="glyph" transform="translate(562 322)">
+          <circle cx="0" cy="0" r="13" fill="#0B1430" stroke="#FFB866" stroke-width="1.8"/>
+          <line id="la-hour" x1="0" y1="0" x2="0" y2="-6.5" stroke="#FFD08A" stroke-width="2" stroke-linecap="round" transform="rotate(300)"/>
+          <line id="la-min" x1="0" y1="0" x2="0" y2="-9.5" stroke="#FFD08A" stroke-width="1.4" stroke-linecap="round" transform="rotate(0)"/>
+          <circle cx="0" cy="0" r="1.6" fill="#FFD08A"/>
+        </g>
+      </svg>
+      <span class="sky__label sky__label--in"><b>India</b><span>Your iPhone</span></span>
+      <span class="sky__label sky__label--px"><b>Proxy</b><span>Your own Decodo IP</span></span>
+      <span class="sky__label sky__label--la"><b>Los Angeles</b><span>What the apps see</span></span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h3 class="section-title">The route your phone takes</h3>
+    <ol class="route-cards">
+      <li class="route-card">
+        <span class="route-card__pin route-card__pin--in" aria-hidden="true"></span>
+        <h4>Your iPhone in India</h4>
+        <p>A reset iPhone, set to English and the United States. No Indian SIM card.</p>
+      </li>
+      <li class="route-card">
+        <span class="route-card__pin route-card__pin--px" aria-hidden="true"></span>
+        <h4>The proxy</h4>
+        <p>The free Happ app sends all traffic to one fixed US IP that only you use.</p>
+      </li>
+      <li class="route-card">
+        <span class="route-card__pin route-card__pin--la" aria-hidden="true"></span>
+        <h4>Los Angeles</h4>
+        <p>TikTok, Instagram and YouTube see a US address and a US time zone.</p>
+      </li>
+    </ol>
+
+    <h3 class="section-title">A short start, then four phases</h3>
+    <ol class="phase-cards">
+      <li><a class="phase-card" href="#step-need"><span class="phase-card__n phase-card__n--start" aria-hidden="true"></span><span class="phase-card__t">Before you start</span><span class="phase-card__d">Costs, risks, and the one-phone, one-IP rule.</span></a></li>
+      <li><a class="phase-card" href="#step-reset"><span class="phase-card__n">1</span><span class="phase-card__t">Set up the iPhone</span><span class="phase-card__d">Reset, US region, new Apple Account.</span></a></li>
+      <li><a class="phase-card" href="#step-buy-proxy"><span class="phase-card__n">2</span><span class="phase-card__t">Buy and set up the proxy</span><span class="phase-card__d">Decodo IP, Happ app, location check.</span></a></li>
+      <li><a class="phase-card" href="#step-tiktok"><span class="phase-card__n">3</span><span class="phase-card__t">Create the accounts</span><span class="phase-card__d">TikTok, Instagram, YouTube, and Facebook options.</span></a></li>
+      <li><a class="phase-card" href="#step-warm-up"><span class="phase-card__n">4</span><span class="phase-card__t">Warm up and post</span><span class="phase-card__d">3–5 quiet days, then post and read the numbers.</span></a></li>
+    </ol>
+    <p class="start-note"><svg class="i" aria-hidden="true"><use href="#i-info"/></svg><span>Step 2 explains the risks in plain words. Please read it before you buy anything.</span></p>
+  </div>
+</section>
+
+<!-- ============================== GUIDE ============================== -->
+<section id="view-guide" class="view view--guide" aria-label="Setup guide">
+  <div class="wrap">
+    <div class="sky routebar" id="routebar">
+      <div class="routebar__top">
+        <p class="routebar__status" id="route-status">Step 1 of 24</p>
+        <p class="routebar__done" id="route-done">0 of 24 done</p>
+      </div>
+      <div class="routebar__track" aria-hidden="true">
+        <svg class="routebar__svg" viewBox="0 0 1000 96" preserveAspectRatio="none" focusable="false">
+          <defs>
+            <linearGradient id="rb-g" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#8FB0FF"/>
+              <stop offset=".5" stop-color="#EDF1FB"/>
+              <stop offset="1" stop-color="#FF9A5E"/>
+            </linearGradient>
+          </defs>
+          <path id="rb-track" d="M24 80 Q 500 -16 976 80" fill="none" stroke="#33426E" stroke-width="2.5" stroke-dasharray="3 7" vector-effect="non-scaling-stroke"/>
+          <path id="rb-fill" d="M24 80 Q 500 -16 976 80" fill="none" stroke="url(#rb-g)" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <span class="rb-node" data-node="0" style="left:2.4%;top:83.33%"></span>
+        <span class="rb-node rb-node--px" data-node="1" style="left:50%;top:33.33%"></span>
+        <span class="rb-node" data-node="2" style="left:97.6%;top:83.33%"></span>
+        <span class="rb-dot" id="rb-dot" style="left:2.4%;top:83.33%"></span>
+      </div>
+      <div class="routebar__labels" aria-hidden="true">
+        <span>India</span><span>Proxy</span><span>Los Angeles</span>
+      </div>
+    </div>
+
+    <div class="guide">
+      <nav class="outline" id="outline" aria-labelledby="outline-title">
+        <button class="outline__toggle" id="outline-toggle" type="button" aria-expanded="false" aria-controls="outline-panel">
+          <svg class="i" aria-hidden="true"><use href="#i-list"/></svg>
+          <span class="outline__toggle-text">All steps</span>
+          <span class="outline__toggle-count" id="outline-count"></span>
+        </button>
+        <div class="outline__panel" id="outline-panel">
+          <h2 class="outline__title" id="outline-title">All steps</h2>
+          <div class="outline__phase">
+            <h3>Before you start</h3>
+            <ol>
+              <li><a href="#step-need" data-step="need"><span class="o-text">What you need and what it costs</span></a></li>
+              <li><a href="#step-risks" data-step="risks"><span class="o-text">Read this first</span></a></li>
+              <li><a href="#step-one-ip" data-step="one-ip"><span class="o-text">One phone, one IP</span></a></li>
+              <li><a href="#step-network" data-step="network"><span class="o-text">Office Wi-Fi and work accounts</span></a></li>
+            </ol>
+          </div>
+          <div class="outline__phase">
+            <h3>Phase 1 · Set up the iPhone</h3>
+            <ol>
+              <li><a href="#step-reset" data-step="reset"><span class="o-text">Factory reset the iPhone</span></a></li>
+              <li><a href="#step-first-setup" data-step="first-setup"><span class="o-text">First-time setup</span></a></li>
+              <li><a href="#step-apple-account" data-step="apple-account"><span class="o-text">New Apple Account</span></a></li>
+              <li><a href="#step-verify-number" data-step="verify-number"><span class="o-text">Verify with a US number</span></a></li>
+            </ol>
+          </div>
+          <div class="outline__phase">
+            <h3>Phase 2 · Buy and set up the proxy</h3>
+            <ol>
+              <li><a href="#step-buy-proxy" data-step="buy-proxy"><span class="o-text">Buy a Decodo proxy</span></a></li>
+              <li><a href="#step-proxy-details" data-step="proxy-details"><span class="o-text">Find your proxy details</span></a></li>
+              <li><a href="#step-install-happ" data-step="install-happ"><span class="o-text">Install Happ</span></a></li>
+              <li><a href="#step-happ-fields" data-step="happ-fields"><span class="o-text">Add your proxy in Happ</span></a></li>
+              <li><a href="#step-happ-on" data-step="happ-on"><span class="o-text">Turn on Happ</span></a></li>
+              <li><a href="#step-geo-check" data-step="geo-check"><span class="o-text">Check your location</span></a></li>
+              <li><a href="#step-time-zone" data-step="time-zone"><span class="o-text">Set the time zone</span></a></li>
+              <li><a href="#step-stay-on" data-step="stay-on"><span class="o-text">Test that Happ stays on</span></a></li>
+            </ol>
+          </div>
+          <div class="outline__phase">
+            <h3>Phase 3 · Create the accounts</h3>
+            <ol>
+              <li><a href="#step-tiktok" data-step="tiktok"><span class="o-text">TikTok</span></a></li>
+              <li><a href="#step-instagram" data-step="instagram"><span class="o-text">Instagram</span></a></li>
+              <li><a href="#step-youtube" data-step="youtube"><span class="o-text">YouTube</span></a></li>
+              <li><a href="#step-facebook" data-step="facebook"><span class="o-text">Facebook (only if needed)</span></a></li>
+              <li><a href="#step-linking" data-step="linking"><span class="o-text">Link the accounts later</span></a></li>
+            </ol>
+          </div>
+          <div class="outline__phase">
+            <h3>Phase 4 · Warm up and post</h3>
+            <ol>
+              <li><a href="#step-warm-up" data-step="warm-up"><span class="o-text">Warm up for 3–5 days</span></a></li>
+              <li><a href="#step-move-media" data-step="move-media"><span class="o-text">Move videos to the phone</span></a></li>
+              <li><a href="#step-posting" data-step="posting"><span class="o-text">Start posting</span></a></li>
+            </ol>
+          </div>
+
+          <div class="reset" id="reset">
+            <button class="btn btn--quiet btn--sm" type="button" id="reset-open" aria-controls="reset-confirm" aria-expanded="false">
+              <svg class="i" aria-hidden="true"><use href="#i-reset"/></svg>Reset progress
+            </button>
+            <div class="reset__confirm" id="reset-confirm" hidden>
+              <p id="reset-q" tabindex="-1">Clear all ticks and start again? This only affects this browser.</p>
+              <div class="reset__actions">
+                <button class="btn btn--danger btn--sm" type="button" id="reset-yes">Yes, reset</button>
+                <button class="btn btn--ghost btn--sm" type="button" id="reset-no">Cancel</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="stage">
+        <p class="stage-note stage-note--win" id="phase-win" hidden><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span id="phase-win-text"></span></p>
+        <p class="stage-note" id="detour" hidden><svg class="i" aria-hidden="true"><use href="#i-left"/></svg><span>You jumped here from another page.</span> <a id="detour-link" href="#step-need">Back to step 1</a></p>
+        <div class="steps" id="steps">
+
+<!-- ======== BEFORE YOU START ======== -->
+<section class="step" id="step-need" data-phase="0" aria-labelledby="h-need">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--0">Before you start</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-need" tabindex="-1">What you need and what it costs</h2>
+    <p class="lede">Get these ready first. Apart from the phone, the costs are small.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ul class="needs">
+        <li class="need">
+          <span class="need__icon" aria-hidden="true"><svg class="i"><use href="#i-phone"/></svg></span>
+          <div><h3>An old iPhone</h3><p>iPhone X or newer.</p></div>
+          <p class="need__cost">About $120–150 used</p>
+        </li>
+        <li class="need">
+          <span class="need__icon" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+          <div><h3>A Decodo Dedicated ISP proxy, 3 IPs</h3><p>About $3.33 per IP. Unlimited traffic. Renews every month. You can ask for your money back within 14 days.</p></div>
+          <p class="need__cost">$9.99 a month + VAT</p>
+        </li>
+        <li class="need">
+          <span class="need__icon" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h6M7 14h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>TextVerified credit</h3><p>For one US phone number check. You need more if you rent a number for a long time.</p></div>
+          <p class="need__cost">A few dollars</p>
+        </li>
+        <li class="need">
+          <span class="need__icon" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.5M9 9.8a4 4 0 1 0 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Happ – Proxy Utility</h3><p>The iPhone app that connects to your proxy.</p></div>
+          <p class="need__cost">Free</p>
+        </li>
+        <li class="need">
+          <span class="need__icon" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h3>Time</h3><p>Set up in one sitting. Then use the apps normally for some days before you post.</p></div>
+          <p class="need__cost">1–2 hours, then 3–5 days</p>
+        </li>
+      </ul>
+      <p class="total"><span class="total__k">To start</span><span>About <strong>$9.99 + VAT a month</strong> for the proxy, plus <strong>a few dollars</strong> of TextVerified credit. The phone is extra if you need one.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-risks" data-phase="0" data-next="I understand, continue" aria-labelledby="h-risks">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--0">Before you start</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-risks" tabindex="-1">Read this first</h2>
+    <p class="lede">Read this once. Then decide if this setup is right for you.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ul class="risks">
+        <li>
+          <h3>TikTok is blocked in India</h3>
+          <p>The Indian government blocked TikTok by order. This setup sends the phone's traffic through the US to work around that block.</p>
+        </li>
+        <li>
+          <h3>The platforms can ban the account</h3>
+          <p>Hiding your real location breaks the TikTok and Instagram rules on authentic accounts. The platforms can restrict or ban an account at any time.</p>
+        </li>
+        <li>
+          <h3>You decide</h3>
+          <p>You decide if this is right for your company. Check your company IT policy before you use office Wi-Fi.</p>
+        </li>
+      </ul>
+      <p class="note">This guide does not show how to make a Facebook profile with a made-up name. Facebook requires a real person's name. <a class="xref" href="#step-facebook">Facebook options</a> gives the honest choices.</p>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-one-ip" data-phase="0" aria-labelledby="h-one-ip">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--0">Before you start</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-one-ip" tabindex="-1">One phone, one IP</h2>
+    <p class="lede">Each iPhone uses one proxy IP. It never switches to another one.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <div class="pairs" role="img" aria-label="Phone 1 uses port 10001. Phone 2 uses port 10002. Phone 3 uses port 10003. Each port is one fixed IP in Los Angeles.">
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 1</span><span class="pair__line"></span><span class="pair__port">10001</span><span class="pair__line"></span><span class="pair__ip">LA IP 1</span></div>
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 2</span><span class="pair__line"></span><span class="pair__port">10002</span><span class="pair__line"></span><span class="pair__ip">LA IP 2</span></div>
+        <div class="pair"><span class="pair__phone"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phone 3</span><span class="pair__line"></span><span class="pair__port">10003</span><span class="pair__line"></span><span class="pair__ip">LA IP 3</span></div>
+      </div>
+      <ul class="checks">
+        <li>With 3 IPs, you can run 3 phones.</li>
+        <li>The safest choice is one account per platform on each phone.</li>
+        <li>The original guide gives no number for accounts per phone. The 3-IP pack most likely means three phones.</li>
+      </ul>
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div>
+          <h3>Two or three TikTok accounts on one phone?</h3>
+          <p>They share one device and one IP. TikTok can link them. A ban on one account can hit the others.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-network" data-phase="0" aria-labelledby="h-network">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--0">Before you start</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-network" tabindex="-1">Office Wi-Fi and work accounts</h2>
+    <p class="lede">Office Wi-Fi is fine. A work Gmail on this phone is not.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <h3>Office Wi-Fi</h3>
+      <ul class="checks">
+        <li>Office Wi-Fi is fine as the base network. While Happ is on, TikTok sees the proxy's US IP.</li>
+        <li class="is-caution">The office firewall may block the proxy type that Happ uses (called SOCKS). <a class="xref" href="#step-geo-check">Check your location</a> tells you. If Safari will not load with Happ on, try a phone hotspot.</li>
+        <li>You set up the iPhone and the Apple Account on the office's Indian IP. That is fine, because TikTok is not installed yet.</li>
+        <li>Install and open the social apps only after the location check shows the US.</li>
+        <li class="is-caution">Check your company IT policy.</li>
+        <li>Use the same network every day if you can.</li>
+      </ul>
+
+      <h3>Work Gmail on this phone: don't</h3>
+      <ul class="crosses">
+        <li>Google may flag sign-ins from India and Los Angeles.</li>
+        <li>Google Workspace admins can see US sign-ins. Some require a device-management profile. That profile lets IT see or wipe the phone.</li>
+        <li>Contact sync plus TikTok access to contacts can suggest the account to your real contacts.</li>
+        <li>Each time the proxy drops, the phone syncs from an Indian IP.</li>
+      </ul>
+      <div class="callout">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <div>
+          <h3>If you really must</h3>
+          <p>Use Gmail in Safari only. Turn off contact sync. Never give apps access to Contacts.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PHASE 1 ======== -->
+<section class="step" id="step-reset" data-phase="1" aria-labelledby="h-reset">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--1">Phase 1 · Set up the iPhone</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-reset" tabindex="-1">Factory reset the iPhone</h2>
+    <p class="lede">Start with a clean phone. A reset deletes everything on it.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ol class="do">
+        <li>On the iPhone, go to:
+          <span class="val val--path"><code>Settings → General → Transfer or Reset iPhone → Erase All Content and Settings</code></span>
+        </li>
+        <li>Follow the screens until the phone restarts and shows “Hello”.</li>
+      </ol>
+      <div class="links">
+        <a class="go" href="https://support.apple.com/en-us/108931" target="_blank" rel="noopener">Apple's guide to erase an iPhone</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-first-setup" data-phase="1" aria-labelledby="h-first-setup">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--1">Phase 1 · Set up the iPhone</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-first-setup" tabindex="-1">First-time setup: choose exactly these options</h2>
+    <p class="lede">The iPhone asks many questions. Give these answers, in this order.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <div class="table-wrap">
+        <table class="tbl tbl--2">
+          <caption class="sr">First-time setup screens and what to choose</caption>
+          <thead><tr><th scope="col">Screen</th><th scope="col">Choose</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-label="Screen">Language</th><td data-label="Choose"><strong>English</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Country or Region</th><td data-label="Choose"><strong>United States</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Quick Start</th><td data-label="Choose"><strong>Set Up Without Another Device</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Wi-Fi</th><td data-label="Choose"><strong>Connect.</strong> Office Wi-Fi is fine. See <a class="xref" href="#step-network">Office Wi-Fi</a>.</td></tr>
+            <tr><th scope="row" data-label="Screen">Age range</th><td data-label="Choose"><strong>Adult</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Face ID</th><td data-label="Choose"><strong>Set Up Later</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Passcode</th><td data-label="Choose"><strong>Set one</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Transfer your data</th><td data-label="Choose"><strong>Don't transfer anything</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Apple Account</th><td data-label="Choose">Tap <strong>Forgot password or don't have an Apple Account?</strong>, then <strong>Set Up Later in Settings</strong>. You make the account in <a class="xref" href="#step-apple-account">New Apple Account</a>.</td></tr>
+            <tr><th scope="row" data-label="Screen">Location Services</th><td data-label="Choose"><strong>Off</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Cellular</th><td data-label="Choose"><strong>Set Up Later</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Apple Pay</th><td data-label="Choose"><strong>Set Up Later</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Screen Time</th><td data-label="Choose"><strong>Set Up Later</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Analytics</th><td data-label="Choose"><strong>Don't Share</strong></td></tr>
+            <tr><th scope="row" data-label="Screen">Siri</th><td data-label="Choose"><strong>Set Up Later</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><strong>See a screen that is not in this list?</strong> For example Terms, Appearance or Updates. Tap <strong>Agree</strong>, <strong>Continue</strong> or <strong>Not Now</strong>.</p>
+      <div class="callout callout--stop">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+        <div><h3>No Indian SIM card</h3><p>Do not put an Indian SIM card in this phone. Not now, not later.</p></div>
+      </div>
+    </div>
+    <figure class="device">
+      <div class="phone phone--crop" aria-hidden="true">
+        <div class="phone__screen ios">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars"></span></div>
+          <p class="ios__big">Select Your Country or Region</p>
+          <ul class="ios__group">
+            <li>United Arab Emirates</li>
+            <li>United Kingdom</li>
+            <li class="is-picked">United States <svg class="i"><use href="#i-check"/></svg></li>
+            <li>Uruguay</li>
+            <li>Uzbekistan</li>
+          </ul>
+        </div>
+      </div>
+      <figcaption>Pick <strong>United States</strong>, not India. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="step-apple-account" data-phase="1" aria-labelledby="h-apple-account">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--1">Phase 1 · Set up the iPhone</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-apple-account" tabindex="-1">Create a new Apple Account for this phone only</h2>
+    <p class="lede">This phone gets its own Apple Account. Keep it apart from your own.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ul class="checks">
+        <li>The account is free. It comes with a new <strong>@icloud.com</strong> email address.</li>
+        <li>Use it only on this phone.</li>
+        <li>Never sign it in on your personal devices.</li>
+      </ul>
+      <h3>Make it on the iPhone</h3>
+      <ol class="do">
+        <li>Open <strong>Settings</strong>. Tap <strong>Sign in to your iPhone</strong>.</li>
+        <li>Tap <strong>Don't have an Apple Account?</strong> (it can also say <strong>Forgot password or don't have an Apple Account?</strong>). Then tap <strong>Create Apple Account</strong>.</li>
+        <li>Enter a name and a birthday.</li>
+        <li>For the email, choose <strong>Get a free iCloud email address</strong>. Pick the new address and a password.</li>
+      </ol>
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div><h3>When it asks for a phone number, stop</h3><p>Keep that screen open on the iPhone. Go to <a class="xref" href="#step-verify-number">Verify with a US number</a> to get a US number. Then come back and type it in.</p></div>
+      </div>
+      <div class="links">
+        <a class="go go--quiet" href="https://account.apple.com" target="_blank" rel="noopener">Apple Account page, to manage the account later</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-verify-number" data-phase="1" aria-labelledby="h-verify-number">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--1">Phase 1 · Set up the iPhone</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-verify-number" tabindex="-1">Verify the Apple Account with a US phone number</h2>
+    <p class="lede">TextVerified rents real US phone numbers that can get SMS codes. “Credits” means the prepaid money on your TextVerified account.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div>
+          <h3>First choose: a one-time number or a long-term rental</h3>
+          <p>A one-time number is the cheapest. But it is yours for only a few minutes. Later, Apple may send a code to that number, for a new login or a password reset. You will not get that code, and you can lose the account. The original guide skips this risk.</p>
+          <p>Two ways to lower this risk:</p>
+          <ul>
+            <li><strong>Rent a long-term number</strong> on TextVerified. It costs more, but you keep the same number. Do this if the account matters.</li>
+            <li><strong>Or never sign out</strong> of the Apple Account on this phone. Save the password and the recovery key in a safe place.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Get the number and the code</h3>
+      <ol class="do">
+        <li>Make a TextVerified account.</li>
+        <li>Add funds by card or crypto. A small top-up is enough.</li>
+        <li>Tap <strong>New Verification</strong>.</li>
+        <li>Choose the service <strong>Apple</strong>.</li>
+        <li>Type the US number into the phone number field on the iPhone.</li>
+        <li>Wait for the SMS code on the TextVerified dashboard.</li>
+        <li>Type the code on the iPhone.</li>
+        <li>Finish the last Apple Account screens on the iPhone. Tap <strong>Agree</strong> where it asks.</li>
+      </ol>
+      <p class="note"><strong>No code came?</strong> Cancel and try another number. TextVerified normally refunds verifications that get no code.</p>
+      <div class="links">
+        <a class="go" href="https://textverified.com" target="_blank" rel="noopener">TextVerified</a>
+      </div>
+
+      <div class="result">
+        <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>
+        <p><strong>Result:</strong> the phone now uses the United States as its region. TikTok is not in the Indian App Store. The US region lets you download it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PHASE 2 ======== -->
+<section class="step" id="step-buy-proxy" data-phase="2" aria-labelledby="h-buy-proxy">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-buy-proxy" tabindex="-1">Buy a Decodo Dedicated ISP proxy</h2>
+    <p class="lede">This gives you 3 fixed US IPs that only you use. You need a Decodo account to see the pricing page.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ol class="do">
+        <li>Make a Decodo account. You can buy on a laptop. You do not need the iPhone for this step.</li>
+        <li>Choose the <strong>Dedicated ISP</strong> plan. On the product list, it shows as “Dedicated static residential (ISP) proxies”, under “Pay per dedicated IP”.</li>
+        <li>Plan: <strong>3 IPs</strong>.</li>
+        <li>Location: <strong>United States</strong>, then pick a city. We used <strong>Los Angeles (California)</strong> for all 3.</li>
+      </ol>
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div><h3>Pick the locations before you pay</h3><p>To change them later costs extra.</p></div>
+      </div>
+      <div class="links">
+        <a class="go" href="https://dashboard.decodo.com/dedicated-isp-proxies/pricing" target="_blank" rel="noopener">Dedicated ISP pricing</a>
+        <a class="go go--quiet" href="https://decodo.com" target="_blank" rel="noopener">Decodo main site</a>
+      </div>
+
+      <div class="receipt" aria-labelledby="receipt-h">
+        <h3 id="receipt-h">Check these before you pay</h3>
+        <dl>
+          <div><dt>Price per IP</dt><dd>$3.33</dd></div>
+          <div><dt>Traffic</dt><dd>Unlimited</dd></div>
+          <div><dt>Total</dt><dd>$9.99 + VAT</dd></div>
+          <div><dt>Billing</dt><dd>Monthly, auto-renewal</dd></div>
+        </dl>
+        <p class="receipt__foot"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><span><strong>14-day money-back window.</strong> Run the location check on all 3 IPs within 14 days. If one fails, ask Decodo for a replacement or a refund. See <a class="xref" href="#step-geo-check">Check your location</a>.</span></p>
+      </div>
+
+      <details class="more more--compare" id="compare">
+        <summary>Why this plan and not the others</summary>
+      <div class="table-wrap">
+        <table class="tbl tbl--3 tbl--compare">
+          <caption class="sr">Decodo proxy options compared</caption>
+          <thead><tr><th scope="col">Option</th><th scope="col">What happens</th><th scope="col">Verdict</th></tr></thead>
+          <tbody>
+            <tr class="is-pick"><th scope="row" data-label="Option">Dedicated ISP, pay per dedicated IP</th><td data-label="What happens">Your own fixed US IP. Nobody else uses it.</td><td data-label="Verdict"><span class="verdict verdict--yes"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Use this</span></td></tr>
+            <tr><th scope="row" data-label="Option">Datacenter proxies (any)</th><td data-label="What happens">TikTok and Instagram flag these easily. Avoid VPNs for the same reason.</td><td data-label="Verdict"><span class="verdict verdict--no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg>Avoid</span></td></tr>
+            <tr><th scope="row" data-label="Option">Static residential (ISP), pay per IP (~$0.27/IP)</th><td data-label="What happens">Shared with other buyers. If someone else gets the IP flagged, you suffer.</td><td data-label="Verdict"><span class="verdict verdict--no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg>Avoid</span></td></tr>
+            <tr><th scope="row" data-label="Option">Static residential (ISP), pay per GB</th><td data-label="What happens">Traffic comes from a shared pool. It is not your own fixed IP.</td><td data-label="Verdict"><span class="verdict verdict--no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg>Avoid</span></td></tr>
+            <tr><th scope="row" data-label="Option">Residential or Mobile, pay per GB</th><td data-label="What happens">The IPs rotate. This method needs one IP that never changes.</td><td data-label="Verdict"><span class="verdict verdict--no"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg>Avoid</span></td></tr>
+            <tr><th scope="row" data-label="Option">Site Unblocker, Proxy Extension, Proxy Checker</th><td data-label="What happens">Tools for scraping and desktop browsers.</td><td data-label="Verdict"><span class="verdict verdict--na">Not needed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-proxy-details" data-phase="2" aria-labelledby="h-proxy-details">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-proxy-details" tabindex="-1">Find your proxy details in the Decodo dashboard</h2>
+    <p class="lede">You need four values for Happ: address, port, username and password.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ol class="do">
+        <li>In the Decodo dashboard, go to <span class="crumb">Dashboard → Dedicated ISP → Proxy setup</span></li>
+        <li>In the <strong>PROTOCOL</strong> menu, choose <strong>SOCKS5</strong>. The menu may say “endpoint:port”.</li>
+        <li>Find the <strong>Endpoints</strong> table. It has one row for each IP.</li>
+      </ol>
+
+      <figure class="dash" aria-labelledby="dash-cap">
+        <div class="dash__frame" aria-hidden="true">
+          <div class="dash__tabs"><span class="is-on">Proxy setup</span><span>My IP list</span></div>
+          <div class="dash__row"><span class="dash__k">PROTOCOL</span><span class="dash__select">SOCKS5 <svg class="i"><use href="#i-right"/></svg></span><span class="dash__k dash__k--pw">PASSWORD <svg class="i dash__reset"><use href="#i-reset"/></svg></span></div>
+          <div class="dash__table">
+            <div class="dash__th"><span>PROXY ADDRESS</span><span>PORT</span><span>USERNAME</span><span>PASSWORD</span></div>
+            <div class="dash__tr"><span>isp.decodo.com</span><span>10001</span><span>your-username</span><span class="dash__pw">••••• <svg class="i"><use href="#i-eye"/></svg><svg class="i"><use href="#i-copy"/></svg></span></div>
+            <div class="dash__tr"><span>isp.decodo.com</span><span>10002</span><span>your-username</span><span class="dash__pw">••••• <svg class="i"><use href="#i-eye"/></svg><svg class="i"><use href="#i-copy"/></svg></span></div>
+            <div class="dash__tr"><span>isp.decodo.com</span><span>10003</span><span>your-username</span><span class="dash__pw">••••• <svg class="i"><use href="#i-eye"/></svg><svg class="i"><use href="#i-copy"/></svg></span></div>
+          </div>
+        </div>
+        <figcaption id="dash-cap">The Endpoints table, simplified. Tap the eye icon to show the password. Tap the copy icon to copy it.</figcaption>
+      </figure>
+
+      <div class="kv">
+        <div class="kv__row"><span class="kv__k">Proxy address</span><span class="val"><code>isp.decodo.com</code></span></div>
+        <div class="kv__row"><span class="kv__k">Phone 1</span><span class="val"><code>10001</code></span></div>
+        <div class="kv__row"><span class="kv__k">Phone 2</span><span class="val"><code>10002</code></span></div>
+        <div class="kv__row"><span class="kv__k">Phone 3</span><span class="val"><code>10003</code></span></div>
+      </div>
+      <ul class="checks">
+        <li>Never swap the ports between phones later.</li>
+        <li>The same username and password work for all three ports.</li>
+      </ul>
+
+      <div class="callout callout--stop">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+        <div><h3>Not the “My IP list” address</h3><p>Do not use the address from the <strong>My IP list</strong> tab as the server. That is the exit IP that websites see. It is not the address Happ connects to.</p></div>
+      </div>
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div><h3>Password in a screenshot or chat?</h3><p>Reset it. Press the reset icon (a circular arrow) next to PASSWORD at the top. Then update Happ on every phone the same day. After a reset, the old password stops working.</p></div>
+      </div>
+      <div class="links">
+        <a class="go go--quiet" href="https://help.decodo.com/docs/dedicated-isp-proxy-protocols" target="_blank" rel="noopener">Decodo help: proxy protocols</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-install-happ" data-phase="2" aria-labelledby="h-install-happ">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-install-happ" tabindex="-1">Install Happ – Proxy Utility on the iPhone</h2>
+    <p class="lede">Happ has no servers of its own. It connects the phone to the proxy you bought.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <ol class="do">
+        <li>On the new iPhone, open the App Store. It is now the US App Store.</li>
+        <li>Search for this name. Or open the link below on the iPhone.
+          <span class="val val--block"><code>Happ</code></span>
+        </li>
+        <li>Check the listing before you tap Get.</li>
+      </ol>
+      <ul class="checks">
+        <li>Name: <strong>Happ - Proxy Utility</strong></li>
+        <li>Developer: <strong>Flyfrog LLC</strong></li>
+        <li>Price: <strong>Free</strong></li>
+        <li>About <strong>4.7 stars</strong>, with <strong>23,000+</strong> ratings</li>
+      </ul>
+      <div class="links">
+        <a class="go" href="https://apps.apple.com/us/app/happ-proxy-utility/id6504287215" target="_blank" rel="noopener">Happ on the App Store</a>
+      </div>
+      <div class="callout callout--stop">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+        <div><h3>Never pay for Happ</h3><p>Look-alike apps exist. Scammers also sell “official Happ VPNs”. The real app is free.</p></div>
+      </div>
+    </div>
+    <figure class="device">
+      <div class="phone phone--crop phone--short" aria-hidden="true">
+        <div class="phone__screen ios">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars"></span></div>
+          <div class="store">
+            <div class="store__top">
+              <span class="store__icon"></span>
+              <div>
+                <p class="store__name">Happ - Proxy Utility</p>
+                <p class="store__dev">Flyfrog LLC</p>
+                <span class="store__get">Get</span>
+              </div>
+            </div>
+            <div class="store__stats">
+              <div><b>4.7</b><span>★★★★★</span><small>23K Ratings</small></div>
+              <div><b>Free</b><span>&nbsp;</span><small>Price</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Check the name, the developer and the price. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step step--fields" id="step-happ-fields" data-phase="2" aria-labelledby="h-happ-fields">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-happ-fields" tabindex="-1">Add your proxy in Happ</h2>
+    <p class="lede">Copy each value from Decodo into the same field in Happ.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <ol class="do">
+        <li>Open Happ. Tap <strong>+</strong>, then <strong>Manual Input</strong>.</li>
+        <li>Set <strong>Protocol</strong> to <strong>Socks</strong>.</li>
+        <li>Fill in each field. Use this table.</li>
+      </ol>
+      <div class="callout callout--tip">
+        <svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>
+        <div><h3>Copy the password on this iPhone</h3><p>On this iPhone, open the Decodo dashboard in Safari and log in. Tap the copy icon next to <strong>PASSWORD</strong>. Then paste it in Happ. A copy on your laptop cannot paste into the iPhone.</p></div>
+      </div>
+      <div class="table-wrap">
+        <table class="tbl tbl--3 tbl--map">
+          <caption class="sr">Happ field, where to find it in Decodo, and what to type</caption>
+          <thead><tr><th scope="col">Happ field</th><th scope="col">Where in Decodo</th><th scope="col">What to type</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-label="Happ field">Protocol</th><td data-label="Where in Decodo">PROTOCOL menu (SOCKS5)</td><td data-label="What to type"><span class="val"><code>Socks</code></span></td></tr>
+            <tr><th scope="row" data-label="Happ field">Name</th><td data-label="Where in Decodo">Not in Decodo</td><td data-label="What to type">Any label, for example <span class="val"><code>LA-1</code></span></td></tr>
+            <tr><th scope="row" data-label="Happ field">Server address</th><td data-label="Where in Decodo">PROXY ADDRESS column</td><td data-label="What to type"><span class="val"><code>isp.decodo.com</code></span></td></tr>
+            <tr><th scope="row" data-label="Happ field">Port</th><td data-label="Where in Decodo">PORT column</td><td data-label="What to type"><span class="ports"><span class="port-line"><span class="val"><code>10001</code></span> phone 1</span><span class="port-line"><span class="val"><code>10002</code></span> phone 2</span><span class="port-line"><span class="val"><code>10003</code></span> phone 3</span></span></td></tr>
+            <tr><th scope="row" data-label="Happ field">User</th><td data-label="Where in Decodo">USERNAME column</td><td data-label="What to type">Your username, shown as <code class="ph">your-username</code> here</td></tr>
+            <tr><th scope="row" data-label="Happ field">Password</th><td data-label="Where in Decodo">PASSWORD column (eye icon)</td><td data-label="What to type">Your password, shown as <code class="ph">your-password</code> here. Copy and paste it. Do not invent a new one.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ol class="do" start="4">
+        <li>Tap <strong>Done</strong>.</li>
+      </ol>
+      <div class="callout">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <div><h3>Ignore the VMess screen</h3><p>Skip its fields: UUID, Security, Network, Header type, FinalMask and TLS. Decodo does not use them.</p></div>
+      </div>
+      <details class="more">
+        <summary>Must you type the password by hand?</summary>
+        <p>It is long and case-sensitive. Copy and paste is safer. These characters are easy to mix up:</p>
+        <ul class="glyphs" aria-label="Characters that are easy to mix up">
+          <li><code>0</code> zero and <code>O</code> capital o</li>
+          <li><code>l</code> small L, <code>I</code> capital i and <code>1</code> one</li>
+        </ul>
+        <p>On the iPhone keyboard: tap <strong>123</strong> for numbers, <strong>#+=</strong> for the underscore <code>_</code>, and <strong>shift</strong> for capitals.</p>
+      </details>
+    </div>
+    <figure class="device">
+      <div class="phone phone--crop" aria-hidden="true">
+        <div class="phone__screen ios">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars"></span></div>
+          <div class="ios__nav"><span>Cancel</span><b>Manual Input</b><span class="ios__nav-done">Done</span></div>
+          <ul class="ios__group ios__group--form">
+            <li><span>Protocol</span><em>Socks</em></li>
+            <li><span>Name</span><em>LA-1</em></li>
+            <li><span>Server address</span><em>isp.decodo.com</em></li>
+            <li><span>Port</span><em>10001</em></li>
+            <li><span>User</span><em>your-username</em></li>
+            <li><span>Password</span><em>••••••••••</em></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption>Happ, Manual Input, with Protocol set to Socks. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="step-happ-on" data-phase="2" aria-labelledby="h-happ-on">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-happ-on" tabindex="-1">Turn on Happ</h2>
+    <p class="lede">iOS treats a proxy app as a VPN. The question it asks is normal.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <ol class="do">
+        <li>The first time you tap <strong>Done</strong> or the power button in Happ, iOS asks: <strong>“Happ” Would Like to Add VPN Configurations</strong>. Tap <strong>Allow</strong>.
+          <p class="aside">The same box says that network activity “may be filtered or monitored”. iOS shows this warning for every VPN or proxy app. Happ sends your traffic only to the Decodo proxy that you bought.</p>
+        </li>
+        <li>Enter your iPhone lock-screen passcode. Not the Decodo password.</li>
+        <li>In Happ, check that your server is selected. It has a blue bar on the left. For example: <strong>LA(California) 1 — Socks | TCP</strong>.</li>
+        <li>Tap the big power button. Happ shows that it is connected. A VPN icon may appear at the top of the screen.</li>
+      </ol>
+      <div class="callout">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <div><h3>Tapped “Don't Allow” by mistake?</h3><p>Tap the power button again. Or go to:</p><p><span class="val val--path"><code>Settings → General → VPN &amp; Device Management → VPN</code></span></p></div>
+      </div>
+    </div>
+    <figure class="device">
+      <div class="phone" aria-hidden="true">
+        <div class="phone__screen ios ios--dim">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars"></span></div>
+          <div class="happ-bg">
+            <div class="happ-bg__server"><i></i>LA(California) 1<small>Socks | TCP</small></div>
+            <div class="happ-bg__power"></div>
+          </div>
+          <div class="alert">
+            <p class="alert__t">“Happ” Would Like to Add VPN Configurations</p>
+            <p class="alert__b">All network activity on this iPhone may be filtered or monitored when using VPN.</p>
+            <div class="alert__btns"><span>Don't Allow</span><span class="alert__allow">Allow</span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Tap <strong>Allow</strong>, then enter the passcode. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="step-geo-check" data-phase="2" aria-labelledby="h-geo-check">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-geo-check" tabindex="-1">Check your location and network</h2>
+    <p class="lede">This check shows what websites see: your country, city, time zone and network.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <ol class="do">
+        <li>With Happ on, open Safari on the iPhone. Go to:
+          <span class="val val--wrap val--url"><code>https://<wbr>geo.brdtest.com<wbr>/mygeo.json</code></span>
+        </li>
+        <li>Look for these values:
+          <ul class="expect">
+            <li><code>"country":"US"</code></li>
+            <li><code>"city":"Los Angeles"</code></li>
+            <li><code>"tz":<wbr>"America/<wbr>Los_Angeles"</code></li>
+          </ul>
+        </li>
+        <li>Check <code>asn</code> and <code>org_name</code>. They must belong to an internet or telecom provider, not a hosting company. Names with words like Hosting, Cloud, Server or Data Center are hosting companies.</li>
+      </ol>
+      <div class="links">
+        <a class="go" href="https://geo.brdtest.com/mygeo.json" target="_blank" rel="noopener">Open the location check</a>
+        <a class="go go--quiet" href="https://bgp.he.net/" target="_blank" rel="noopener">Look up an ASN by its number</a>
+      </div>
+
+      <div class="wrong" id="geo-wrong">
+        <h3><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>Result not matching?</h3>
+        <dl class="wrong__list">
+          <div><dt>It shows <code>"IN"</code> or another country</dt><dd>Happ is off or not connected. Open Happ. Check that it says Connected. Then reload the page. See <a class="xref" href="#step-happ-on">Turn on Happ</a>.</dd></div>
+          <div><dt>Still the wrong country</dt><dd>Check the server, the port and the password in Happ. See <a class="xref" href="#step-happ-fields">Add your proxy in Happ</a>.</dd></div>
+          <div><dt>Wrong city, or a hosting company</dt><dd>Ask Decodo for a replacement IP within the 14 days. See <a class="xref" href="#step-buy-proxy">Buy a Decodo proxy</a>.</dd></div>
+        </dl>
+        <p class="wrong__stop"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg><strong>Do not install TikTok or Instagram until this page shows US.</strong></p>
+      </div>
+      <div class="callout">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <div>
+          <h3>Our real result</h3>
+          <p>ASN 3257, “GTT Communications Inc.”. That is a large US telecom carrier, so it passes. But it is a business network, not a home ISP like AT&amp;T, Comcast, Spectrum or Verizon.</p>
+          <p>If another of your IPs shows a home ISP, put that IP on the phone that matters most.</p>
+        </div>
+      </div>
+      <details class="more">
+        <summary>Optional: check all 3 IPs from a Mac first</summary>
+        <ol class="do">
+          <li>Copy the cURL line from the Decodo dashboard.</li>
+          <li>Paste it into Terminal on a Mac and run it.</li>
+          <li>Change the port to <span class="val"><code>10002</code></span> and run it again. Then do the same with <span class="val"><code>10003</code></span>.</li>
+          <li>Check <code>city</code> and <code>org</code> each time.</li>
+        </ol>
+      </details>
+      <p class="note">These checks prove the network. They do not guarantee how TikTok or Instagram will treat the account.</p>
+    </div>
+    <figure class="device">
+      <div class="phone" aria-hidden="true">
+        <div class="phone__screen ios ios--safari">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars ios__bars--vpn"><b>VPN</b></span></div>
+          <pre class="json">{
+  <i>"country"</i>: <b>"US"</b>,
+  <i>"asn"</i>: {
+    <i>"asnum"</i>: 3257,
+    <i>"org_name"</i>:
+      <u>"GTT Communications Inc."</u>
+  },
+  <i>"geo"</i>: {
+    <i>"city"</i>: <b>"Los Angeles"</b>,
+    <i>"region"</i>: "CA",
+    <i>"tz"</i>: <b>"America/Los_Angeles"</b>
+  }
+}</pre>
+          <div class="safari-bar"><span>geo.brdtest.com</span></div>
+        </div>
+      </div>
+      <figcaption>A good result in Safari. The values in orange must match. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="step-time-zone" data-phase="2" aria-labelledby="h-time-zone">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-time-zone" tabindex="-1">Set the time zone to match the proxy city</h2>
+    <p class="lede">The phone's clock must agree with the IP's city.</p>
+  </header>
+  <div class="step__body step__body--fig">
+    <div class="step__main">
+      <ol class="do">
+        <li>Go to <span class="val val--path"><code>Settings → General → Date &amp; Time</code></span></li>
+        <li>Turn off <strong>Set Automatically</strong>.</li>
+        <li>Tap <strong>Time Zone</strong>. Type this city:
+          <span class="val val--block"><code>Los Angeles</code></span>
+        </li>
+      </ol>
+      <div class="table-wrap">
+        <table class="tbl tbl--2">
+          <caption class="sr">Proxy city and the matching time zone</caption>
+          <thead><tr><th scope="col">Proxy city</th><th scope="col">Time zone to pick</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-label="Proxy city">Los Angeles (California)</th><td data-label="Time zone to pick">Los Angeles</td></tr>
+            <tr><th scope="row" data-label="Proxy city">Oregon</th><td data-label="Time zone to pick">Los Angeles</td></tr>
+            <tr><th scope="row" data-label="Proxy city">Chicago</th><td data-label="Time zone to pick">Chicago</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <figure class="device">
+      <div class="phone phone--crop phone--short" aria-hidden="true">
+        <div class="phone__screen ios">
+          <div class="ios__status"><span>9:41</span><span class="ios__island"></span><span class="ios__bars"></span></div>
+          <div class="ios__nav"><span>‹ General</span><b>Date &amp; Time</b><span></span></div>
+          <ul class="ios__group ios__group--form">
+            <li><span>24-Hour Time</span><i class="tog"></i></li>
+            <li class="is-picked"><span>Set Automatically</span><i class="tog"></i></li>
+            <li class="is-picked"><span>Time Zone</span><em>Los Angeles</em></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption>Set Automatically off. Time Zone: Los Angeles. Simplified drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="step-stay-on" data-phase="2" aria-labelledby="h-stay-on">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--2">Phase 2 · Buy and set up the proxy</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-stay-on" tabindex="-1">Test that Happ stays on</h2>
+    <p class="lede">The connection must hold while the phone sleeps.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ol class="do">
+        <li>Turn Happ on.</li>
+        <li>Lock the phone for 10 minutes.</li>
+        <li>Unlock it. Check that the VPN is still on.</li>
+        <li>If it dropped, turn it on again before you open any social app.</li>
+      </ol>
+      <h3>Turn off Background App Refresh</h3>
+      <p><span class="val val--path"><code>Settings → General → Background App Refresh → Off</code></span></p>
+      <p class="note">iOS keeps the VPN running even with this setting off.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PHASE 3 ======== -->
+<section class="step" id="step-tiktok" data-phase="3" aria-labelledby="h-tiktok">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--3">Phase 3 · Create the accounts</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-tiktok" tabindex="-1">TikTok</h2>
+    <p class="lede">TikTok comes first. Sign up with your Apple Account.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <div class="rule-strip">
+        <h3>The rule for every app</h3>
+        <ul>
+          <li>Happ is on and connected <strong>before</strong> you install or open the app.</li>
+          <li>Make a <strong>new</strong> account on this phone. Never log in to existing Indian accounts.</li>
+          <li>Don't give any app access to Contacts or Location.</li>
+          <li>Turn notifications off.</li>
+        </ul>
+      </div>
+      <ol class="do">
+        <li>Install TikTok from the App Store.</li>
+        <li>Sign up with <strong>Sign in with Apple</strong>, then choose <strong>Hide My Email</strong>.</li>
+        <li>Enter a date of birth. Create a name.</li>
+        <li>Turn notifications off.</li>
+        <li>Skip the interests screen.</li>
+      </ol>
+      <div class="links">
+        <a class="go" href="https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320" target="_blank" rel="noopener">TikTok on the App Store</a>
+      </div>
+      <div class="result">
+        <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>
+        <p><strong>Check:</strong> the For You feed should now look mostly American. If it looks Indian, stop and check Happ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-instagram" data-phase="3" aria-labelledby="h-instagram">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--3">Phase 3 · Create the accounts</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-instagram" tabindex="-1">Instagram</h2>
+    <p class="lede">Instagram has no Sign in with Apple. You sign up with an email address.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <p class="reminder"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Happ on first. New account. No Contacts, no Location, no notifications.</p>
+      <ol class="do">
+        <li>Install Instagram. Tap <strong>Create new account</strong>.</li>
+        <li>Use <strong>email</strong>. Use the phone's new @icloud.com address, or a new Gmail that you made on this phone.</li>
+        <li>Enter a name (a first and a last name), a password, a birthday and a username.</li>
+        <li>Skip <strong>Find contacts</strong> and contact sync.</li>
+        <li>Skip <strong>Connect to Facebook</strong> and Accounts Center.</li>
+        <li>Turn notifications off.</li>
+      </ol>
+      <div class="links">
+        <a class="go" href="https://apps.apple.com/us/app/instagram/id389801252" target="_blank" rel="noopener">Instagram on the App Store</a>
+      </div>
+      <div class="callout callout--warn">
+        <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+        <div><h3>Instagram asks for a phone number?</h3><p>Never use your Indian number. Get a US number from TextVerified and choose the service Instagram. A rented number is safer.</p></div>
+      </div>
+      <div class="stuck" id="instagram-stuck">
+        <h3>Stuck on “What's your name?” and Next does nothing</h3>
+        <p>Try these in order:</p>
+        <ol class="do">
+          <li>Check that Happ is connected and the location check page loads.</li>
+          <li>Type a first and a last name.</li>
+          <li>Close Instagram from the app switcher. Start again.</li>
+          <li>Wait a few hours. Don't tap Next again and again.</li>
+          <li>Sign up on the Instagram website in Safari, with Happ on. Then log in in the app.</li>
+        </ol>
+        <div class="links">
+          <a class="go go--quiet" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram website</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-youtube" data-phase="3" aria-labelledby="h-youtube">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--3">Phase 3 · Create the accounts</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-youtube" tabindex="-1">YouTube</h2>
+    <p class="lede">YouTube needs a Google account. Make a new one on this phone.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <p class="reminder"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Happ on first. New account. No Contacts, no Location, no notifications.</p>
+      <ol class="do">
+        <li>With Happ on, create a new Gmail on this phone.</li>
+        <li>Install YouTube. Sign in with the new Gmail.</li>
+      </ol>
+      <div class="links">
+        <a class="go" href="https://accounts.google.com/signup" target="_blank" rel="noopener">Create a Google account</a>
+        <a class="go" href="https://apps.apple.com/us/app/youtube/id544007664" target="_blank" rel="noopener">YouTube on the App Store</a>
+      </div>
+      <div class="callout callout--stop">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+        <div><h3>Never use your work Gmail</h3><p>See <a class="xref" href="#step-network">Office Wi-Fi and work accounts</a> for the reasons.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-facebook" data-phase="3" data-next="Skip for now, next step" aria-labelledby="h-facebook">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--3">Phase 3 · Create the accounts</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-facebook" tabindex="-1">Facebook (only if you really need it)</h2>
+    <p class="lede">Facebook's rules say a personal profile must use a real person's real name. Meta bans made-up profiles fast, often with an ID check. This guide does not cover how to make one.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <h3>Your options</h3>
+      <ol class="options">
+        <li class="option option--pick">
+          <p class="option__tag">Recommended</p>
+          <h4>Skip it for now</h4>
+          <p>TikTok and Instagram are what the method covers.</p>
+        </li>
+        <li class="option">
+          <h4>Need a Facebook Page?</h4>
+          <p>A real person, you or a teammate, is the admin. They create the Page on <strong>their own phone</strong> and set the Page details to the US.</p>
+          <p>Later, when Instagram is warmed up, link the Page to Instagram in Meta Business Suite. This links Instagram to the admin's real identity.</p>
+          <div class="links">
+            <a class="go go--quiet" href="https://www.facebook.com/pages/create" target="_blank" rel="noopener">Create a Facebook Page</a>
+            <a class="go go--quiet" href="https://business.facebook.com" target="_blank" rel="noopener">Meta Business Suite</a>
+          </div>
+        </li>
+        <li class="option">
+          <h4>Only want ads?</h4>
+          <p>First, try to boost a post from inside Instagram. Check if it still asks for a Page.</p>
+        </li>
+      </ol>
+      <div class="callout callout--stop">
+        <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
+        <div><h3>Checkpoint or ID check?</h3><p>Don't fight it from this phone. Repeated attempts draw attention to the other accounts on the device.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-linking" data-phase="3" aria-labelledby="h-linking">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--3">Phase 3 · Create the accounts</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-linking" tabindex="-1">Link the accounts later, not on day one</h2>
+    <p class="lede">Wait until both accounts post and get healthy views. Then link them.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <h3>TikTok to Instagram</h3>
+      <p><span class="crumb">Profile → Edit profile → Instagram → log in</span></p>
+      <h3>Instagram to TikTok</h3>
+      <p><span class="crumb">Profile → Edit profile → Links → Add external link</span></p>
+      <p>Then paste your TikTok profile URL.</p>
+      <ul class="crosses">
+        <li>Never link to personal or work accounts.</li>
+        <li>Instagram and Facebook both belong to Meta. Once they are linked, a problem on one can affect the other.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PHASE 4 ======== -->
+<section class="step" id="step-warm-up" data-phase="4" aria-labelledby="h-warm-up">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--4">Phase 4 · Warm up and post</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-warm-up" tabindex="-1">Warm up for 3–5 days</h2>
+    <p class="lede">New accounts must look like normal people first.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <p class="days__lead">Every day: <strong>watch, like, follow and comment</strong> in your niche.</p>
+      <ol class="days" aria-label="Warm-up days">
+        <li><b>Day 1</b><span>Use the apps</span></li>
+        <li><b>Day 2</b><span>Use the apps</span></li>
+        <li><b>Day 3</b><span>Use the apps</span></li>
+        <li class="days__opt"><b>Day 4</b><span>If needed</span></li>
+        <li class="days__opt"><b>Day 5</b><span>If needed</span></li>
+      </ol>
+      <ul class="checks">
+        <li>Use each app every day like a normal person. Watch, like, follow and comment in your niche.</li>
+        <li>Post little or nothing.</li>
+        <li>Before you open any app, check that Happ is connected.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-move-media" data-phase="4" aria-labelledby="h-move-media">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--4">Phase 4 · Warm up and post</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-move-media" tabindex="-1">Move videos and carousels to the phone</h2>
+    <p class="lede">AirDrop is the best way. It works across different Apple Accounts. It goes device to device, not through the proxy, and it is fast.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <h3>Before you send: remove location data</h3>
+      <ul class="checks">
+        <li>iPhone share sheet: <span class="crumb">Options → Location off</span></li>
+        <li>Mac Photos: <span class="crumb">Image → Location → Remove Location</span></li>
+      </ul>
+
+      <h3>Send with AirDrop</h3>
+      <ol class="do">
+        <li>On the TikTok iPhone: <span class="val val--path"><code>Settings → General → AirDrop → Everyone for 10 Minutes</code></span></li>
+        <li>On your Mac or iPhone: select the files, then <strong>Share → AirDrop</strong>, then pick the phone.</li>
+        <li>The files land in Photos.</li>
+        <li>Set AirDrop back to <strong>Receiving Off</strong>.</li>
+      </ol>
+      <div class="callout">
+        <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+        <div><h3>Give the phone a plain name</h3><p>AirDrop shows the phone's name. Rename it to something plain, like “iPhone”.</p><p><span class="val val--path"><code>Settings → General → About → Name</code></span></p></div>
+      </div>
+
+      <details class="more">
+        <summary>Not near the phone? Use Google Drive</summary>
+        <ul class="checks">
+          <li>Upload the files to a folder in <strong>your own</strong> Google Drive. Set the folder to “Anyone with the link can view”. Open the link in Safari on the iPhone and download. No login needed.</li>
+          <li>Or share the folder with the phone's new Gmail. Then in the Drive app: <span class="crumb">Shared with me → ⋯ → Send a copy → Save video</span></li>
+        </ul>
+        <p class="note">Don't log in to the phone's new Gmail from other devices. Google sees India and Los Angeles at the same time and may lock it.</p>
+      </details>
+
+      <h3>Avoid on this phone</h3>
+      <ul class="crosses">
+        <li>WhatsApp and Telegram. They need a phone number, and an Indian number links the phone to you.</li>
+        <li>Your personal or work Google or Dropbox logins.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step-posting" data-phase="4" aria-labelledby="h-posting">
+  <header class="step__head">
+    <p class="step__meta"><span class="phase-tag phase-tag--4">Phase 4 · Warm up and post</span><span class="step__count"></span><span class="step__done-badge"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Done</span></p>
+    <h2 id="h-posting" tabindex="-1">Start posting and read the numbers</h2>
+    <p class="lede">Start slow. Post when the US is awake. Watch the views.</p>
+  </header>
+  <div class="step__body">
+    <div class="step__main">
+      <ul class="checks">
+        <li>Start with one post a day on each platform. Build up slowly.</li>
+        <li>Don't upload dozens of videos in week one.</li>
+        <li>Post when the US is awake. Evening in Los Angeles is about <strong>8–11 AM in India</strong>.</li>
+        <li>Track the views for the first two weeks.</li>
+      </ul>
+
+      <h3>Views on new TikTok videos</h3>
+      <p class="note">A rough guide from the original article.</p>
+      <ol class="scale">
+        <li class="scale__band scale__band--low"><b>Under 300</b><span>Reach is limited. The account may be shadowbanned: the app shows your videos to almost no one. Stop posting for a few days, keep normal use, and check the setup: Happ on, the location check shows US, the feed looks American. See <a class="xref xref--fix" href="#fix-views">Fix a problem: views under 300</a>.</span></li>
+        <li class="scale__band scale__band--mid"><b>300–500</b><span>Inconclusive.</span></li>
+        <li class="scale__band scale__band--ok"><b>500–800</b><span>A healthy account.</span></li>
+        <li class="scale__band scale__band--top"><b>1,000+</b><span>A strong start.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+        </div><!-- /steps -->
+
+        <div class="stepnav" id="stepnav">
+          <a class="btn btn--ghost stepnav__help" href="#fix" aria-label="Fix a problem"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg><span class="stepnav__help-t" aria-hidden="true">Help</span></a>
+          <a class="btn btn--ghost stepnav__back" id="btn-back" href="#"><svg class="i" aria-hidden="true"><use href="#i-left"/></svg>Back</a>
+          <button class="btn btn--quiet btn--sm stepnav__undo" id="btn-undo" type="button" hidden>Mark as not done</button>
+          <button class="btn btn--primary stepnav__next" id="btn-next" type="button"><span id="btn-next-text">Done, next step</span><svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div><!-- /stage -->
+    </div><!-- /guide -->
+  </div>
+</section>
+
+<!-- ============================== DAILY RULES ============================== -->
+<section id="rules" class="view view--rules" aria-labelledby="rules-title">
+  <div class="wrap wrap--narrow">
+    <div class="complete complete--partial" id="partial" hidden>
+      <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
+      <div>
+        <p class="complete__t" id="partial-t">You skipped some steps.</p>
+        <p>Go back and finish them before the phone goes into daily use. <a id="partial-link" href="#step-need">Go to the first open step</a></p>
+      </div>
+    </div>
+    <div class="complete" id="complete" hidden>
+      <svg class="i" aria-hidden="true"><use href="#i-check"/></svg>
+      <div>
+        <p class="complete__t">Setup complete. Well done.</p>
+        <p>From now on, these rules are all the account runner needs. Print them and keep them next to the phone.</p>
+      </div>
+    </div>
+    <div class="sheet">
+      <div class="sheet__head">
+        <div>
+          <h2 id="rules-title" tabindex="-1">Daily rules</h2>
+          <p class="sheet__sub">For the person who runs the accounts. Keep this next to the phone.</p>
+        </div>
+        <div class="sheet__print">
+          <button class="btn btn--ghost" type="button" id="btn-print"><svg class="i" aria-hidden="true"><use href="#i-print"/></svg>Print</button>
+          <p class="sheet__print-note">Print from any page of this site, and you get these rules.</p>
+        </div>
+      </div>
+
+      <div class="session">
+        <h3>Before every session</h3>
+        <ol class="session__steps">
+          <li><span><b>Open Happ.</b> Check that it says Connected.</span></li>
+          <li><span><b>Then open the app.</b> Only after Happ is connected.</span></li>
+          <li><span><b>Close the app when you finish.</b> Swipe it away. Leave Happ on.</span></li>
+        </ol>
+      </div>
+
+      <div class="dodont">
+        <div class="dodont__col dodont__col--do">
+          <h3><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Do</h3>
+          <ul>
+            <li>Keep Happ on the whole time any social app is open.</li>
+            <li>Use only this phone for these accounts.</li>
+            <li>Keep the phone in English, US region, Los Angeles time zone.</li>
+            <li>Watch and engage in your niche before you post.</li>
+            <li>Start with a few posts, then slowly post more.</li>
+            <li>Check the views on new videos.</li>
+          </ul>
+        </div>
+        <div class="dodont__col dodont__col--dont">
+          <h3><svg class="i" aria-hidden="true"><use href="#i-x"/></svg>Don't</h3>
+          <ul>
+            <li>Don't open any social app when Happ is off.</li>
+            <li>Don't change the server, port or password in Happ.</li>
+            <li>Don't log in to these accounts on another phone or computer.</li>
+            <li>Don't add a work or personal Gmail or Apple Account to this phone.</li>
+            <li>Don't put an Indian SIM in this phone.</li>
+            <li>Don't give apps access to Contacts or Location.</li>
+            <li>Don't turn on Location Services or Background App Refresh.</li>
+            <li>Don't post many videos at the start.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="quick">
+        <h3>Quick fixes</h3>
+        <ul>
+          <li><b>Happ dropped:</b> open Happ, tap the power button, wait for Connected. Close any app that was open.</li>
+          <li><b>Feed looks Indian:</b> close the app. Check Happ and the location check. Then open the app again.</li>
+          <li><b>Views under 300 on several videos:</b> stop posting for a few days. Keep normal use.</li>
+        </ul>
+      </div>
+      <p class="sheet__foot">Something else wrong? Open “Fix a problem” at <strong class="addr">sachintyagi89.github.io/us-social-setup/#fix</strong></p>
+    </div>
+    <p class="after-sheet"><a class="btn btn--ghost" href="#fix"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg>Fix a problem</a></p>
+  </div>
+</section>
+
+<!-- ============================== FIX ============================== -->
+<section id="fix" class="view view--fix" aria-labelledby="fix-title">
+  <div class="wrap">
+    <header class="view__head">
+      <h2 id="fix-title" tabindex="-1">Fix a problem</h2>
+      <p class="lede">Find what you see. Then follow the fix.</p>
+    </header>
+    <nav class="jump" aria-label="Problems on this page">
+      <ul>
+        <li><a href="#fix-slow">Very slow internet</a></li>
+        <li><a href="#fix-location">Location check not US</a></li>
+        <li><a href="#fix-safari">Safari won't load</a></li>
+        <li><a href="#fix-drop">Happ keeps dropping</a></li>
+        <li><a href="#fix-feed">Feed looks Indian</a></li>
+        <li><a href="#fix-insta">Instagram name screen</a></li>
+        <li><a href="#fix-fb">Facebook checkpoint</a></li>
+        <li><a href="#fix-views">Views under 300</a></li>
+        <li><a href="#fix-apple">Lost Apple Account code</a></li>
+      </ul>
+    </nav>
+    <ul class="fixes">
+      <li class="fix" id="fix-slow">
+        <h3 tabindex="-1">The internet is very slow</h3>
+        <p>Some slowness is normal. Traffic goes from India to Los Angeles and back.</p>
+        <ol class="do">
+          <li>Run a speed test with Happ off, then with Happ on.</li>
+          <li>Test on another network too, for example a phone hotspot. This shows if the office Wi-Fi is the cause.</li>
+          <li>Try the <strong>DIRECT IP</strong> option on the Decodo Proxy setup page. Put the address and port it shows into Happ. The exit IP stays the same, so the one-IP rule holds. Run the location check again.</li>
+          <li>In Happ settings, look for a remote DNS or DNS-through-proxy option.</li>
+          <li>Your plan has unlimited traffic. You can ask Decodo support about a faster gateway.</li>
+        </ol>
+        <p><a class="xref" href="#step-proxy-details">Find your proxy details</a></p>
+        <div class="links">
+          <a class="go go--quiet" href="https://www.speedtest.net" target="_blank" rel="noopener">Speed test</a>
+          <a class="go go--quiet" href="https://geo.brdtest.com/mygeo.json" target="_blank" rel="noopener">Location check</a>
+          <a class="go go--quiet" href="https://decodo.com" target="_blank" rel="noopener">Decodo</a>
+        </div>
+      </li>
+      <li class="fix" id="fix-location">
+        <h3 tabindex="-1">The location check does not show US</h3>
+        <ol class="do">
+          <li>It shows <code>"IN"</code> or another country: Happ is off or not connected. Open Happ. Check that it says Connected. Reload the page.</li>
+          <li>Still wrong: check the server, the port and the password in Happ.</li>
+          <li>Wrong city, or a hosting company in <code>org_name</code>: ask Decodo for a replacement IP within the 14 days.</li>
+        </ol>
+        <p><strong>Do not install TikTok or Instagram until the check shows US.</strong></p>
+        <p><a class="xref" href="#step-geo-check">Check your location</a></p>
+      </li>
+      <li class="fix" id="fix-safari">
+        <h3 tabindex="-1">Happ connects, but Safari won't load</h3>
+        <p>Check the server, the port and the password in Happ. The password is the most common cause. The server must be:</p>
+        <p><span class="val"><code>isp.decodo.com</code></span></p>
+        <p>Office firewalls can block SOCKS proxies. Test on another network, for example a phone hotspot.</p>
+        <p><a class="xref" href="#step-happ-fields">Add your proxy in Happ</a></p>
+      </li>
+      <li class="fix" id="fix-drop">
+        <h3 tabindex="-1">Happ keeps dropping</h3>
+        <p>Reconnect before you open any app: open Happ, tap the big power button, and wait for Connected.</p>
+        <p>If an app was open while Happ was off, close that app.</p>
+        <p><a class="xref" href="#step-stay-on">Test that Happ stays on</a></p>
+      </li>
+      <li class="fix" id="fix-feed">
+        <h3 tabindex="-1">The feed looks Indian</h3>
+        <p>Close the app. Check Happ and the location check. Then open the app again.</p>
+        <p><a class="xref" href="#step-geo-check">Check your location</a></p>
+      </li>
+      <li class="fix" id="fix-insta">
+        <h3 tabindex="-1">Instagram is stuck at the name screen</h3>
+        <p>Follow the five fixes in the Instagram step, in order.</p>
+        <p><a class="xref" href="#step-instagram">Instagram</a></p>
+      </li>
+      <li class="fix" id="fix-fb">
+        <h3 tabindex="-1">Facebook shows a checkpoint or ID check</h3>
+        <p>Stop. Don't fight it from this phone.</p>
+        <p><a class="xref" href="#step-facebook">Facebook options</a></p>
+      </li>
+      <li class="fix" id="fix-views">
+        <h3 tabindex="-1">Views under 300 on several videos</h3>
+        <p>Stop posting for a few days. Keep normal use. Check the setup: Happ is on, the location check shows US, and the feed looks American.</p>
+        <p><a class="xref" href="#step-posting">Start posting</a></p>
+      </li>
+      <li class="fix" id="fix-apple">
+        <h3 tabindex="-1">You lost the Apple Account code</h3>
+        <ol class="do">
+          <li>Still signed in on this phone? Do not sign out.</li>
+          <li>Save the password and the recovery key today, in a safe place.</li>
+          <li>While you are still signed in, rent a long-term number on TextVerified. Add it to the Apple Account as a trusted phone number.</li>
+        </ol>
+        <p><a class="xref" href="#step-verify-number">Verify with a US number</a></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <p><strong>Credits.</strong> Method from “How to get 1 billion US views on TikTok &amp; Instagram from anywhere in the world” by @vatsal_sanghvi on X. Extra tips come from a real setup run.</p>
+    <p><a class="go go--quiet" href="https://x.com/vatsal_sanghvi/status/2117613293435334781" target="_blank" rel="noopener">Read the original guide</a></p>
+    <p class="footer__small">Not affiliated with TikTok, Meta, Google, Apple, Decodo, TextVerified or Happ. Prices as of December 2026. Your progress stays in this browser only. This site uses no cookies and no tracking.</p>
+  </div>
+</footer>
+
+<div class="sr" aria-live="polite" aria-atomic="true" id="live"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
