@@ -237,7 +237,8 @@ main { display: block; outline: none; }
 }
 @media (min-width: 960px) { .hero { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); } }
 
-.hero__pre { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink-2); margin-bottom: 18px; }
+.hero__pre { display: flex; align-items: flex-start; gap: 10px; max-width: 34rem; font-weight: 600; color: var(--ink-2); margin-bottom: 18px; }
+.hero__pre .dot { margin-top: .5em; flex: none; }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .dot--sun { background: linear-gradient(135deg, var(--sun-1), var(--sun-2)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--sun-1) 20%, transparent); }
 .hero__title {
@@ -860,7 +861,7 @@ html:not(.js) .stepnav, html:not(.js) .outline__toggle, html:not(.js) .reset, ht
 .stepnav__help { display: none; }
 @media (max-width: 719px) {
   html { scroll-padding-bottom: 96px; }
-  .js body[data-view="guide"] .footer { padding-bottom: 112px; }
+  .js body[data-view="guide"] main { padding-bottom: 112px; }
   .js .stepnav__help { display: inline-flex; flex: none; padding: 0; width: 52px; flex-direction: column; gap: 0; font-size: .72rem; line-height: 1; }
   .js .stepnav__help .i { width: 20px; height: 20px; color: var(--accent); }
   .js .stepnav__help-t { margin-top: 3px; }
@@ -939,7 +940,6 @@ a.xref { font-weight: 700; }
 .footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--ink-2); font-size: .95rem; }
 .footer__in { display: grid; gap: 10px; max-width: 1240px; }
 .footer__small { color: var(--ink-3); font-size: .88rem; }
-.js .view--guide ~ .footer { }
 
 /* ---------- Round 2 additions ---------- */
 
