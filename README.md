@@ -2,8 +2,6 @@
 
 A step-by-step guide website. It walks a person in India through setting up one iPhone for US TikTok, Instagram and YouTube accounts, with a dedicated US proxy.
 
-The method comes from a public guide by @vatsal_sanghvi on X. The site adds tips from a real setup run.
-
 ## View it locally
 
 Open `index.html` in a browser. No build step and no server are needed.
